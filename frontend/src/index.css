@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 47% 11%;
+    --foreground: 213 31% 91%;
+    --card: 222 44% 13%;
+    --card-foreground: 213 31% 91%;
+    --popover: 222 44% 13%;
+    --popover-foreground: 213 31% 91%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 222 47% 11%;
+    --secondary: 217 19% 27%;
+    --secondary-foreground: 213 31% 91%;
+    --muted: 217 19% 20%;
+    --muted-foreground: 215 16% 57%;
+    --accent: 217 19% 27%;
+    --accent-foreground: 213 31% 91%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 213 31% 91%;
+    --border: 217 19% 22%;
+    --input: 217 19% 22%;
+    --ring: 217 91% 60%;
+    --radius: 0.5rem;
+
+    /* Brand colors */
+    --brand-blue: 217 91% 60%;
+    --brand-emerald: 160 84% 39%;
+    --brand-amber: 38 92% 50%;
+    --brand-red: 0 84% 60%;
+    --brand-purple: 271 81% 56%;
+    --brand-cyan: 186 94% 43%;
+  }
+
+  .light {
+    --background: 0 0% 98%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222 47% 11%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 217 91% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  ::-webkit-scrollbar {
+    @apply w-1.5 h-1.5;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground/30;
+  }
+}
+
+@layer components {
+  .sidebar-nav-item {
+    @apply flex items-center gap-2.5 px-3 py-2 rounded-md text-sm text-muted-foreground
+           hover:bg-accent hover:text-accent-foreground transition-colors cursor-pointer
+           border-l-2 border-transparent;
+  }
+  .sidebar-nav-item.active {
+    @apply bg-primary/10 text-primary border-l-primary font-medium;
+  }
+  .stat-card {
+    @apply bg-card border border-border rounded-xl p-5 relative overflow-hidden;
+  }
+  .data-table-row {
+    @apply border-b border-border hover:bg-muted/30 transition-colors;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold;
+  }
+}

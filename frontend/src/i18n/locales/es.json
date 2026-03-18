@@ -1,0 +1,96 @@
+{
+  "nav": {
+    "dashboard": "Panel Principal",
+    "analytics": "Analíticas",
+    "franchisees": "Franquiciados",
+    "locations": "Ubicaciones",
+    "users": "Usuarios",
+    "royalties": "Regalías",
+    "sales": "Reportes de Ventas",
+    "tasks": "Tareas",
+    "tickets": "Tickets de Soporte",
+    "announcements": "Anuncios",
+    "activity": "Registro de Actividad",
+    "documents": "Documentos",
+    "signOut": "Cerrar Sesión"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Algo salió mal",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "submit": "Enviar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "export": "Exportar",
+    "all": "Todo",
+    "status": "Estado",
+    "priority": "Prioridad",
+    "actions": "Acciones",
+    "viewAll": "Ver Todo",
+    "noData": "No se encontraron datos"
+  },
+  "auth": {
+    "login": "Iniciar Sesión",
+    "email": "Correo Electrónico",
+    "password": "Contraseña",
+    "loginBtn": "Ingresar a FranchiseForge",
+    "welcomeBack": "Bienvenido de vuelta",
+    "selectRole": "Selecciona un rol para demo",
+    "invalidCredentials": "Correo o contraseña incorrectos"
+  },
+  "dashboard": {
+    "totalSalesYTD": "Ventas Totales del Año",
+    "royaltiesCollected": "Regalías Cobradas",
+    "overdueRoyalties": "Regalías Vencidas",
+    "openTickets": "Tickets Abiertos",
+    "pendingTasks": "Tareas Pendientes",
+    "activeFranchisees": "Franquiciados Activos",
+    "totalLocations": "Total de Ubicaciones",
+    "complianceScore": "Puntuación de Cumplimiento",
+    "recentActivity": "Actividad Reciente",
+    "performanceLeaderboard": "Tabla de Rendimiento"
+  },
+  "franchisees": {
+    "title": "Gestión de Franquiciados",
+    "add": "Agregar Franquiciado",
+    "name": "Nombre",
+    "owner": "Propietario",
+    "plan": "Plan",
+    "locations": "Ubicaciones",
+    "compliance": "Cumplimiento",
+    "joined": "Fecha de Ingreso"
+  },
+  "royalties": {
+    "title": "Gestión de Regalías",
+    "amountDue": "Monto Adeudado",
+    "amountPaid": "Monto Pagado",
+    "period": "Período",
+    "dueDate": "Fecha de Vencimiento",
+    "paidDate": "Fecha de Pago",
+    "markPaid": "Marcar como Pagado",
+    "sendReminder": "Enviar Recordatorio",
+    "collectionRate": "Tasa de Cobro"
+  },
+  "tickets": {
+    "title": "Tickets de Soporte",
+    "newTicket": "Nuevo Ticket",
+    "subject": "Asunto",
+    "description": "Descripción",
+    "assignedTo": "Asignado a",
+    "resolve": "Resolver",
+    "reply": "Responder",
+    "assign": "Asignar"
+  },
+  "tasks": {
+    "title": "Gestión de Tareas",
+    "newTask": "Nueva Tarea",
+    "assignedTo": "Asignado a",
+    "dueDate": "Fecha Límite",
+    "markDone": "Marcar como Completo",
+    "complete": "Completado"
+  }
+}

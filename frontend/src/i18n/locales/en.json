@@ -1,0 +1,96 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "analytics": "Analytics",
+    "franchisees": "Franchisees",
+    "locations": "Locations",
+    "users": "Users",
+    "royalties": "Royalties",
+    "sales": "Sales Reports",
+    "tasks": "Tasks",
+    "tickets": "Support Tickets",
+    "announcements": "Announcements",
+    "activity": "Activity Log",
+    "documents": "Documents",
+    "signOut": "Sign Out"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "submit": "Submit",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "all": "All",
+    "status": "Status",
+    "priority": "Priority",
+    "actions": "Actions",
+    "viewAll": "View All",
+    "noData": "No data found"
+  },
+  "auth": {
+    "login": "Sign In",
+    "email": "Email",
+    "password": "Password",
+    "loginBtn": "Sign in to FranchiseForge",
+    "welcomeBack": "Welcome back",
+    "selectRole": "Select a role to demo",
+    "invalidCredentials": "Invalid email or password"
+  },
+  "dashboard": {
+    "totalSalesYTD": "Total Sales YTD",
+    "royaltiesCollected": "Royalties Collected",
+    "overdueRoyalties": "Overdue Royalties",
+    "openTickets": "Open Tickets",
+    "pendingTasks": "Pending Tasks",
+    "activeFranchisees": "Active Franchisees",
+    "totalLocations": "Total Locations",
+    "complianceScore": "Compliance Score",
+    "recentActivity": "Recent Activity",
+    "performanceLeaderboard": "Performance Leaderboard"
+  },
+  "franchisees": {
+    "title": "Franchisee Management",
+    "add": "Add Franchisee",
+    "name": "Name",
+    "owner": "Owner",
+    "plan": "Plan",
+    "locations": "Locations",
+    "compliance": "Compliance",
+    "joined": "Joined"
+  },
+  "royalties": {
+    "title": "Royalty Management",
+    "amountDue": "Amount Due",
+    "amountPaid": "Amount Paid",
+    "period": "Period",
+    "dueDate": "Due Date",
+    "paidDate": "Paid Date",
+    "markPaid": "Mark Paid",
+    "sendReminder": "Send Reminder",
+    "collectionRate": "Collection Rate"
+  },
+  "tickets": {
+    "title": "Support Tickets",
+    "newTicket": "New Ticket",
+    "subject": "Subject",
+    "description": "Description",
+    "assignedTo": "Assigned To",
+    "resolve": "Resolve",
+    "reply": "Reply",
+    "assign": "Assign"
+  },
+  "tasks": {
+    "title": "Task Management",
+    "newTask": "New Task",
+    "assignedTo": "Assigned To",
+    "dueDate": "Due Date",
+    "markDone": "Mark Complete",
+    "complete": "Completed"
+  }
+}
